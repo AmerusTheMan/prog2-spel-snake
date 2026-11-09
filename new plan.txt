@@ -1,0 +1,19 @@
+snake är lista på absoluta grid-positioner
+grid är 2d array
+positioner är [x, y]
+
+snake är inte i grid
+grid ska endast spara information om omvärlden
+    - väggar, mat, kanske mer
+
+varje tick:
+    kolla vad som händer om snake rör sig:
+        - flytta snake?
+        - mata snake?
+        - döda snake?
+    
+    rita grid
+    rita snake
+
+
+kordinater sparas som en kordinat klass
